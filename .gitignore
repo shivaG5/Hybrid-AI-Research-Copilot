@@ -1,0 +1,36 @@
+# Virtual Environments
+venv/
+venv2/
+ragas_env/
+ragas_env2_gemini/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# FAISS (optional)
+# Uncomment if you don't want to upload the index
+# *.faiss
+# *.pkl
